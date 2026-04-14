@@ -22,7 +22,7 @@ export default function Hero() {
 
         <div className="flex gap-4 flex-wrap mt-10">
           <a
-            href="#"
+            href="https://app.challengemenow.xyz"
             className="pixel text-[8px] tracking-wider bg-white text-black px-7 py-4 border-2 border-white hover:bg-transparent hover:text-white transition-all no-underline"
           >
             START CHALLENGE →
@@ -52,13 +52,13 @@ export default function Hero() {
         </div>
       </div>
 
-      
+
       <div className="relative flex-1 w-full lg:w-auto h-100 lg:h-[85vh] flex items-center justify-center mt-10 lg:mt-0">
         <SplineScene />
         ...
       </div>
 
-      
+
       <div className="pixel absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[18vw] text-white/1.5 whitespace-nowrap pointer-events-none select-none z-0">
         CMN
       </div>

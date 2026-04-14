@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 // ─── SEO METADATA ─────────────────────────────────────────────────────────────
-const APP_URL = "https://challengemenow.com"; // 🔁 update to your real domain
+const APP_URL = "https://challengemenow.xyz"; // 🔁 update to your real domain
 const APP_NAME = "ChallengeMeNow";
 const APP_TITLE = "ChallengeMeNow — Prove What You Actually Know";
 const APP_DESCRIPTION =

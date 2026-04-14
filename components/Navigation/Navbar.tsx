@@ -27,7 +27,7 @@ export default function Navbar() {
           ))}
           <li>
             <a
-              href="#"
+              href="https://app.challengemenow.xyz"
               className="pixel text-[7px] tracking-wider bg-white text-black px-4 py-2.5 hover:bg-neutral-200 transition-colors no-underline"
             >
               START FREE
@@ -42,19 +42,16 @@ export default function Navbar() {
           aria-label={menuOpen ? "Close menu" : "Open menu"}
         >
           <span
-            className={`block w-6 h-0.5 bg-white origin-center transition-transform duration-300 ease-in-out ${
-              menuOpen ? "translate-y-2 rotate-45" : ""
-            }`}
+            className={`block w-6 h-0.5 bg-white origin-center transition-transform duration-300 ease-in-out ${menuOpen ? "translate-y-2 rotate-45" : ""
+              }`}
           />
           <span
-            className={`block w-6 h-0.5 bg-white transition-opacity duration-200 ease-in-out ${
-              menuOpen ? "opacity-0" : "opacity-100"
-            }`}
+            className={`block w-6 h-0.5 bg-white transition-opacity duration-200 ease-in-out ${menuOpen ? "opacity-0" : "opacity-100"
+              }`}
           />
           <span
-            className={`block w-6 h-0.5 bg-white origin-center transition-transform duration-300 ease-in-out ${
-              menuOpen ? "-translate-y-2 -rotate-45" : ""
-            }`}
+            className={`block w-6 h-0.5 bg-white origin-center transition-transform duration-300 ease-in-out ${menuOpen ? "-translate-y-2 -rotate-45" : ""
+              }`}
           />
         </button>
       </nav>
@@ -80,7 +77,7 @@ export default function Navbar() {
           onClick={() => setMenuOpen(false)}
           tabIndex={menuOpen ? 0 : -1}
         >
-         ✕
+          ✕
         </button>
 
         {/* Links stagger in with increasing delay */}
@@ -102,7 +99,7 @@ export default function Navbar() {
         ))}
 
         <a
-          href="#"
+          href="https://app.challengemenow.xyz"
           tabIndex={menuOpen ? 0 : -1}
           style={{ transitionDelay: menuOpen ? "340ms" : "0ms" }}
           className={`

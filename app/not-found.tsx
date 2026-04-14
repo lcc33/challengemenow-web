@@ -46,9 +46,8 @@ function AstronautScene() {
     <div className="relative w-full h-full">
       {/* Loading state */}
       <div
-        className={`absolute inset-0 flex flex-col items-center justify-center gap-3 transition-opacity duration-700 ${
-          loaded ? "opacity-0 pointer-events-none" : "opacity-100"
-        }`}
+        className={`absolute inset-0 flex flex-col items-center justify-center gap-3 transition-opacity duration-700 ${loaded ? "opacity-0 pointer-events-none" : "opacity-100"
+          }`}
       >
         <div className="flex gap-1.5">
           {[0, 1, 2, 3].map((i) => (
@@ -65,7 +64,7 @@ function AstronautScene() {
       {/* Spline scene */}
       <div className={`w-full h-full transition-opacity duration-700 ${loaded ? "opacity-100" : "opacity-0"}`}>
         <Spline
-          
+
           scene="https://prod.spline.design/FzjhH6ANFPh8OA0e/scene.splinecode"
           onLoad={() => setLoaded(true)}
           className="w-full h-full"
@@ -272,7 +271,7 @@ export default function NotFound() {
                 ← TAKE ME HOME
               </Link>
               <Link
-                href="/#how-it-works"
+                href="https://app.challengemenow.xyz"
                 className="pixel text-[8px] tracking-wider text-white px-6 py-4 border-2 border-neutral-800 hover:border-white transition-all no-underline text-center flex-1"
               >
                 START A CHALLENGE
